@@ -50,3 +50,7 @@ streamlit run app.py
 ---
 
 Projeto desenvolvido para fins educacionais, como parte dos estudos de Desenvolvimento de Sistemas.
+
+## 🎓 Contexto acadêmico
+
+Projeto acadêmico desenvolvido como parte de atividades de formação em Desenvolvimento de Sistemas, com o objetivo de aplicar conhecimentos de programação, operações matemáticas e entrada e processamento de dados.
